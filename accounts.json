@@ -1,0 +1,16 @@
+{
+  "_note": "IND is currently blocked by the game server (BR_FFI_BLOCKED_IND_REGION_LOGIN), so IND entries are disabled. Other regions work. Keep this file private.",
+  "default_region": "BD",
+  "rotate_hours": {
+    "IND": 6,
+    "default": 6.5
+  },
+  "accounts": [
+    {
+      "region": "BD",
+      "uid": "8528846321",
+      "password": "77350D442BAD1D9D9DF6C5C32CE461C102E27188DBA389BE43E94DDAF8692080",
+      "enabled": true
+    }
+  ]
+}
